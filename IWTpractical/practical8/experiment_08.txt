@@ -1,0 +1,8 @@
+Experiment 8: Online Course Webpage (Meta Tags, Favicon, SEO)
+In this experiment, we build an online course webpage optimized for search engines (SEO).
+Inside the head section, we add meta tags for description, keywords, author, and viewport.
+We include Open Graph meta tags so the page looks great when shared on social media.
+We add a small browser tab icon called a favicon using the link tag.
+A clear page title and canonical URL help search engines index the page properly.
+Inside the body, semantic tags and proper heading levels organize the course modules.
+This helps users and search engines easily find and understand the webpage.

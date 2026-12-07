@@ -1,0 +1,8 @@
+Experiment 24: Mini Project: Complete Responsive Website
+In this final mini project, we build and deploy "Campus Connect," a complete college website.
+We combine HTML5 semantic structure, custom CSS3 styling, and Bootstrap 5 responsive grids.
+The site features a sticky navbar, full-screen hero banner, course cards, and an events table.
+We add an interactive contact form with custom JavaScript validation and live status alerts.
+We apply accessibility features like skip links, proper labels, and visible focus outlines.
+We optimize images and code, validate with W3C tools, and test across multiple devices.
+Finally, we deploy the finished project live on GitHub Pages.

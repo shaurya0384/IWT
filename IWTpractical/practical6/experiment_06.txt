@@ -1,0 +1,8 @@
+Experiment 6: Student Registration Form
+In this experiment, we build an online student registration form using HTML5.
+We use the form tag to group various user input controls together.
+Text and password fields collect the student's full name and account password.
+Radio buttons allow selecting one gender, while checkboxes let students pick multiple hobbies.
+A dropdown select menu provides a clean list of engineering courses to choose from.
+A multi-line textarea is included for typing the home address.
+Finally, submit, reset, and cancel buttons let the user send or clear the form.

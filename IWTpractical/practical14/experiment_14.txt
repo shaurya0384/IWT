@@ -1,0 +1,8 @@
+Experiment 14: Responsive Food Menu using CSS Flexbox
+In this experiment, we build a responsive campus cafe menu using CSS Flexbox.
+By setting display: flex on the menu container, food cards align neatly in rows.
+We use flex-wrap so cards automatically move to the next line on smaller screens.
+Properties like justify-content, align-items, and gap control spacing and alignment.
+Each food card uses flex sizing to grow and shrink smoothly to fill available space.
+A media query stacks the navigation bar and cards into a single column on mobile phones.
+This shows how Flexbox makes building flexible, modern layouts simple.

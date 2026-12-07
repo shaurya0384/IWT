@@ -1,0 +1,8 @@
+Experiment 22: Deploying a Static Website on GitHub Pages
+In this experiment, we publish our static website live on the internet using GitHub Pages.
+First, we create a new public repository on GitHub to host our project files.
+We upload our HTML, CSS, JavaScript, and image folders either directly or via Git commands.
+We make sure the main homepage file is named index.html and placed in the root folder.
+In the repository settings under Pages, we select the main branch as the publishing source.
+Within a couple of minutes, GitHub generates a live public URL for our website.
+We open the link on desktop and mobile to verify that all pages and assets load properly.

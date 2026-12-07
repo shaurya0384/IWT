@@ -1,0 +1,8 @@
+Experiment 13: Product/Service Card Layout using the Box Model
+In this experiment, we design product cards to understand the CSS Box Model.
+Every HTML element is treated as a rectangular box made of content, padding, border, and margin.
+We set width, height, backgrounds, inner padding, borders, and outer margins on the cards.
+We compare two cards using different values of the box-sizing property.
+With content-box, padding and border add to the total width, making the card wider.
+With border-box, padding and border stay inside the set width, keeping the size exact.
+This teaches us how to control element sizing and spacing accurately.

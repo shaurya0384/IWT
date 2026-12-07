@@ -1,0 +1,8 @@
+Experiment 20: Debugging and Validating HTML and CSS
+In this experiment, we find and fix deliberate errors in a broken college webpage.
+We inspect the code for issues like unclosed HTML tags, broken links, and missing alt text.
+We also fix CSS mistakes like misspelled properties, missing units, and overlapping footers.
+Using Browser Developer Tools (Console, Network, and Elements tabs), we test live fixes.
+Once corrected, we check the HTML code using the W3C Markup Validator.
+We also verify the stylesheets using the W3C CSS Validator until zero errors remain.
+This teaches us how to troubleshoot bugs and write clean, standards-compliant code.

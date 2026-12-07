@@ -1,0 +1,8 @@
+Experiment 21: Cross-Browser Testing and Performance Optimization
+In this experiment, we test a college event webpage across different browsers and screen sizes.
+We check compatibility issues like video formats and CSS support using Developer Tools and caniuse.com.
+Next, we optimize website resources so the page loads much faster for users.
+We compress images into WebP format, add responsive sizes, and enable lazy loading.
+We minify CSS and JavaScript files, preload critical styles, and defer non-blocking scripts.
+For videos, we set preload="metadata" so large files only download when clicked.
+Finally, we run Google Lighthouse audits before and after to measure the speed improvements.

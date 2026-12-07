@@ -1,0 +1,8 @@
+Experiment 2: Personal Profile Webpage
+In this experiment, we build a basic personal profile webpage using HTML5.
+We start with the standard HTML5 document structure using html, head, and body tags.
+We use different heading tags to organize sections like About Me, Education, and Skills.
+Paragraph tags and formatting tags like bold, italic, and underline style the text.
+We also add HTML comments to leave helpful notes inside the code.
+Finally, we include clickable hyperlinks to external websites, email addresses, and page sections.
+This teaches us the core building blocks of creating a simple webpage.

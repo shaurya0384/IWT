@@ -1,0 +1,8 @@
+Experiment 3: Department Webpage using Semantic HTML5 Elements
+In this experiment, we create a college department webpage using semantic HTML5 tags.
+Instead of generic boxes, we use meaningful tags like header, nav, main, section, and footer.
+The header holds the department title, while the nav bar provides links to page sections.
+Inside the main area, section and article tags organize department news and details.
+An aside tag is used to display a sidebar with quick links like syllabus and results.
+Using semantic tags makes the code cleaner and easier for browsers and search engines to read.
+This gives the webpage a clear, logical layout from top to bottom.

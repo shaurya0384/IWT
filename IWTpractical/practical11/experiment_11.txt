@@ -1,0 +1,8 @@
+Experiment 11: Inline, Internal and External CSS
+In this experiment, we learn the three ways to apply CSS styles to an HTML webpage.
+Inline CSS is written directly inside an HTML tag using the style attribute.
+Internal CSS is placed inside a style tag within the head section of the HTML file.
+External CSS is written in a separate .css file and linked to the HTML document.
+We practice using element, class, ID, and grouping selectors to target specific parts.
+We also test different color formats (HEX, RGB, HSL) and CSS units (px, em, rem, vw).
+This demonstrates how CSS separates webpage design from its HTML structure.

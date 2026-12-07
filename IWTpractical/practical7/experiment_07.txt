@@ -1,0 +1,8 @@
+Experiment 7: Form Validation using HTML5 Attributes
+In this experiment, we upgrade the student registration form with built-in HTML5 validation.
+We add the required attribute so users cannot submit the form with empty mandatory fields.
+We use minlength, maxlength, and pattern attributes to check name and mobile number formats.
+Special input types like email, url, number, and date automatically verify user entries.
+We set min and max limits on age, birth date, and 12th-grade percentage.
+Custom title messages guide the user on how to fix mistakes, like password rules.
+This ensures accurate data is collected before the form is ever sent to the server.

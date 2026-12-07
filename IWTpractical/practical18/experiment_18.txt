@@ -1,0 +1,8 @@
+Experiment 18: Web Page Layout using Bootstrap Grid and Utilities
+In this experiment, we build a structured college webpage using the Bootstrap 5 framework.
+We link the Bootstrap CSS file and organize content inside containers, rows, and columns.
+Using the 12-column responsive grid, sections resize automatically across mobile and desktop screens.
+We build a three-column row, a main content area with a sidebar, and a four-column department row.
+We apply Bootstrap utility classes for colors, padding, margins, borders, shadows, and flexbox.
+This allows us to create a clean, responsive layout quickly with minimal custom CSS.
+It demonstrates the speed and convenience of using a CSS framework.

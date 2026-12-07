@@ -1,0 +1,8 @@
+Experiment 5: College Event Webpage (Images, Audio, Video)
+In this experiment, we create an annual college fest webpage filled with multimedia.
+We use the img tag with alt text and size attributes to display the event poster.
+We embed an event theme song using the HTML5 audio tag with playback controls and loop.
+We add a highlights clip using the video tag along with a preview poster image.
+We provide multiple media file formats so the audio and video work across all browsers.
+We also use figure and figcaption tags to display gallery photos with captions.
+This teaches us how to make webpages interactive and visually engaging with media.

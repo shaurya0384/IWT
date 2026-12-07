@@ -1,0 +1,8 @@
+Experiment 17: CSS Transforms, Transitions and Animations
+In this experiment, we add smooth motion and visual effects to a webpage using CSS.
+We use CSS transforms to scale, rotate, skew, and move buttons, images, and cards.
+Adding the transition property makes hover effects like button lifts happen smoothly.
+We create a 3D flip card that rotates around on hover to reveal its back side.
+Using @keyframes rules, we build continuous animations like a pulsing circle and spinning loader.
+We also animate a bouncing ball that changes colors automatically over time.
+This teaches us how to bring static webpages to life without using JavaScript.

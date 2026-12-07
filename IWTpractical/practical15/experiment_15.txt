@@ -1,0 +1,8 @@
+Experiment 15: Responsive News Portal using Media Queries
+In this experiment, we create a daily news portal that adapts to phones, tablets, and desktops.
+We include the viewport meta tag and use relative units like rem, em, %, and vw.
+By default, the mobile layout displays news stories in a single vertical column.
+We add CSS media queries with breakpoints at 768px for tablets and 1024px for desktops.
+On wider screens, the layout automatically expands into two-column and three-column grids.
+We also add a print media query to hide navigation bars and sidebars when printing.
+This ensures the news portal looks great and reads well on any screen size.

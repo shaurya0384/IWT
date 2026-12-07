@@ -1,0 +1,8 @@
+Experiment 19: Student Portal using Bootstrap Components
+In this experiment, we build a complete student portal using pre-built Bootstrap components.
+We add a sticky, responsive navigation bar with a collapsible mobile menu and dropdown list.
+Inside the dashboard, we use Bootstrap cards inside a grid to show attendance and CGPA.
+Another section displays enrolled courses as equal-height cards with styled action buttons.
+We also build a neat contact and query form using Bootstrap form controls and radio buttons.
+Finally, we include the Bootstrap JavaScript bundle to make menus and dropdowns interactive.
+This shows how to assemble professional web interfaces rapidly using Bootstrap.

@@ -1,0 +1,8 @@
+Experiment 16: Pseudo-classes and Pseudo-elements
+In this experiment, we style elements based on their state and position using CSS pseudo-classes.
+We use :hover, :active, :focus, :valid, and :invalid to style interactive links, buttons, and inputs.
+Structural pseudo-classes like :first-child and :nth-child style specific items in a list.
+Next, we use pseudo-elements like ::first-letter and ::selection to style parts of text.
+We use ::before and ::after to insert stars, quotation marks, badges, and tooltips via CSS.
+This adds decorative and functional details without cluttering the HTML code.
+It shows how to make webpages more dynamic using pure CSS.

@@ -1,0 +1,8 @@
+Experiment 12: Student Profile: Selectors, Specificity, Inheritance
+In this experiment, we build a student profile to explore advanced CSS rules.
+We use attribute and combined selectors (like child and sibling combinators) for precise styling.
+We observe inheritance, where child elements automatically adopt font and color from the body.
+We also see how the inherit keyword can force non-inherited properties like borders to pass down.
+Next, we test CSS specificity, where ID selectors override class and element selectors.
+Finally, we see how the !important rule overrides all standard specificity levels.
+This helps us predict which CSS styles will win when multiple rules target the same element.

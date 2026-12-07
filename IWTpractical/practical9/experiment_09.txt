@@ -1,0 +1,8 @@
+Experiment 9: College/Student Portal with UI/UX Principles
+In this experiment, we create a student portal focused on good UI and UX design principles.
+We use consistent colors, fonts, and spacing across the entire page for a clean look.
+A sticky top navigation bar with hover effects helps students switch sections easily.
+Dashboard cards highlight key information like attendance, CGPA, and pending fees at a glance.
+We add a feedback form with simple JavaScript to check if the inputs are filled.
+Clear green success or red error messages give instant feedback after submitting.
+This makes the interface intuitive, user-friendly, and easy to navigate.

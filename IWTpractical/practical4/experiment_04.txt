@@ -1,0 +1,8 @@
+Experiment 4: Course Information Webpage (Lists, Tables, Links)
+In this experiment, we design a course information webpage for B.Tech students.
+We use an unordered list with bullet points to display the main subjects.
+We use an ordered, numbered list with nested sub-lists to show the unit-wise syllabus.
+Next, we build a structured table with rows and columns to display the weekly timetable.
+We also merge table cells using colspan for events like seminars.
+Navigation links at the top let users jump directly to subjects, syllabus, or timetable.
+This shows how to organize complex academic data neatly on a webpage.

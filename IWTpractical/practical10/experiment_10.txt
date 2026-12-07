@@ -1,0 +1,8 @@
+Experiment 10: Accessibility Improvements for the Portal
+In this experiment, we make the student portal accessible to users with disabilities.
+We add a hidden "Skip to main content" link that appears for keyboard users.
+Semantic tags and ARIA labels help screen readers understand the page structure.
+Every form input is properly paired with a label and grouped using fieldset and legend.
+Descriptive alt text is added to images so visually impaired users know what is shown.
+High color contrast, large readable fonts, and clear focus outlines improve usability.
+This ensures everyone, including assistive technology users, can navigate the portal.

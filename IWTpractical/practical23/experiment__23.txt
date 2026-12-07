@@ -1,0 +1,8 @@
+Experiment 23: Website Maintenance and Validation
+In this experiment, we perform routine maintenance on our live GitHub Pages website.
+We update outdated webpage content, such as adding new upcoming events and updating the year.
+We check for and fix broken links, wrong file paths, and case-sensitivity mismatches.
+We re-validate our updated HTML and CSS files using official W3C online validators.
+We run accessibility audits and test keyboard navigation to ensure the site remains inclusive.
+We also check responsive behavior across mobile, tablet, and desktop screen widths.
+Finally, we commit and push all updates to GitHub so the live site stays fresh and error-free.
